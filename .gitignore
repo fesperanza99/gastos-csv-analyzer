@@ -1,0 +1,8 @@
+# Variables de entorno (contienen contraseñas reales)
+.env
+
+# Entorno virtual y archivos temporales de Python (para cuando empecemos el backend)
+__pycache__/
+*.pyc
+.venv/
+venv/
